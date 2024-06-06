@@ -2,8 +2,6 @@
  Python 3.6.8 is used here (/usr/bin/python3)
  Compiling and installing from source
 Instructions
-![Screenshot from 2024-06-06 09-57-46](https://github.com/ahmedqamesh/mopshub-sw-kcu102/assets/8536649/7ec0939e-345b-4ca1-ac25-7f7bf3cf5020)
-
 
 
 ------------
