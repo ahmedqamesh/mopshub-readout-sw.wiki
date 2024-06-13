@@ -1,11 +1,9 @@
-# [Installing  UHAL from a source](https://ipbus.web.cern.ch/doc/user/html/software/install/compile.html):
-By default, uHAL will build the Python bindings using whichever Python installation is accessed through the python command/alias. 
-## Installation
- Python 3.6.8 is used here (/usr/bin/python3)
- Compiling and installing from source
-Instructions
+# Installing  UHAL
+By default, uHAL will build the Python bindings using whichever Python installation is accessed through the python command/alias. (Steps are based on [UHAL Twiki](https://ipbus.web.cern.ch/doc/user/html/software/install/compile.html)).
 
-------------
+## Installation
+ Python 3.6 is used here (/usr/bin/python3)
+
 1.**Install the prerequisites**, 
   * **CentOS7**: System version of BOOST, pugiXML & Erlang:
 ```
